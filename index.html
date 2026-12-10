@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- Indica al navegador que es una página HTML5 y que está en español -->
+<html lang="es">
+<head>
+  <!-- Configuración básica: acentos y "ñ" correctos, y adaptación a móviles -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recursos de Educación Física para docentes de Educación Primaria: programaciones, unidades didácticas, situaciones de aprendizaje, juegos y evaluación.">
+  <title>Inicio | Educación Física - Recursos Docentes</title>
+
+  <!-- Tipografías de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos: aquí está todo el diseño -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== CABECERA Y MENÚ (se repite en todas las páginas) ========== -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a href="index.html" class="logo">
+        <span class="logo__icono" aria-hidden="true">EF</span>
+        <span class="logo__texto">Educación Física<small>Recursos Docentes</small></span>
+      </a>
+
+      <!-- Botón "hamburguesa": solo se ve en móviles -->
+      <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu-principal" class="menu" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="programaciones.html">Programaciones didácticas</a></li>
+          <li><a href="unidades.html">Unidades didácticas</a></li>
+          <li><a href="situaciones.html">Situaciones de aprendizaje</a></li>
+          <li><a href="juegos.html">Juegos y actividades</a></li>
+          <li><a href="evaluacion.html">Evaluación</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== PORTADA (presentación principal) ========== -->
+    <section class="portada">
+      <div class="contenedor portada__interior">
+        <div class="portada__texto">
+          <p class="etiqueta">Educación Primaria · LOMLOE</p>
+          <h1>Educación Física - Recursos Docentes</h1>
+          <p class="portada__lema">
+            Un espacio pensado por y para maestros y maestras de Educación Física:
+            materiales prácticos, organizados y listos para llevar al aula y al patio.
+          </p>
+          <div class="botones">
+            <a href="situaciones.html" class="boton boton--primario">Ver situaciones de aprendizaje</a>
+            <a href="juegos.html" class="boton boton--secundario">Explorar juegos</a>
+          </div>
+        </div>
+        <div class="portada__datos" aria-label="Contenido de la web">
+          <div class="dato"><strong>6</strong><span>Cursos de Primaria</span></div>
+          <div class="dato"><strong>5</strong><span>Competencias específicas</span></div>
+          <div class="dato"><strong>6</strong><span>Bloques de saberes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRESENTACIÓN ========== -->
+    <section class="seccion">
+      <div class="contenedor presentacion">
+        <div>
+          <h2 class="titulo-seccion">¿Qué vas a encontrar aquí?</h2>
+          <p>
+            Esta web reúne recursos de Educación Física para la etapa de Educación Primaria,
+            alineados con el currículo vigente (Real Decreto 157/2022). El objetivo es ahorrar
+            tiempo de planificación y ofrecer propuestas motrices de calidad, inclusivas y
+            fáciles de adaptar a cada grupo.
+          </p>
+          <p>
+            Todos los materiales siguen un enfoque competencial: el alumnado aprende
+            <strong>moviéndose, cooperando y reflexionando</strong> sobre su propia práctica.
+          </p>
+        </div>
+        <ul class="lista-check">
+          <li>Propuestas organizadas por cursos y ciclos.</li>
+          <li>Vinculación con competencias específicas y saberes básicos.</li>
+          <li>Instrumentos de evaluación listos para usar.</li>
+          <li>Juegos con variantes y adaptaciones para la inclusión.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== ACCESOS A LOS APARTADOS ========== -->
+    <section class="seccion seccion--gris">
+      <div class="contenedor">
+        <h2 class="titulo-seccion titulo-seccion--centro">Explora los apartados</h2>
+        <div class="rejilla">
+          <a href="programaciones.html" class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">📘</span>
+            <h3>Programaciones didácticas</h3>
+            <p>Planificación anual por curso con secuenciación de saberes y criterios.</p>
+          </a>
+          <a href="unidades.html" class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">🧩</span>
+            <h3>Unidades didácticas</h3>
+            <p>Sesiones estructuradas por bloques de contenido motriz.</p>
+          </a>
+          <a href="situaciones.html" class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">🎯</span>
+            <h3>Situaciones de aprendizaje</h3>
+            <p>Retos contextualizados con producto final y enfoque competencial.</p>
+          </a>
+          <a href="juegos.html" class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">⚽</span>
+            <h3>Juegos y actividades</h3>
+            <p>Banco de juegos motores, cooperativos, tradicionales y predeportivos.</p>
+          </a>
+          <a href="evaluacion.html" class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">✅</span>
+            <h3>Evaluación</h3>
+            <p>Rúbricas, listas de control y escalas de observación.</p>
+          </a>
+          <a href="recursos.html" class="tarjeta">
+            <span class="tarjeta__icono" aria-hidden="true">📂</span>
+            <h3>Recursos</h3>
+            <p>Normativa, fichas, material imprimible y enlaces de interés.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LLAMADA A LA ACCIÓN ========== -->
+    <section class="seccion">
+      <div class="contenedor aviso">
+        <h2>Movimiento, salud y valores</h2>
+        <p>La Educación Física es mucho más que deporte: es la base de una vida activa y saludable.</p>
+        <a href="recursos.html" class="boton boton--primario">Ir a recursos</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PIE DE PÁGINA (se repite en todas las páginas) ========== -->
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <p><strong>Educación Física - Recursos Docentes</strong></p>
+      <p>Materiales para docentes de Educación Primaria.</p>
+      <p class="pie__copy">© 2026 · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Programa que hace funcionar el menú en móviles -->
+  <script src="js/menu.js"></script>
+</body>
+</html>
